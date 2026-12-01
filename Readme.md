@@ -12,7 +12,10 @@ Pour installer uv, le moyen le plus rapide et recommandé est d'utiliser le scri
 
 Ouvrez votre terminal et exécutez la commande correspondant à votre système d'exploitation :
 • Sur macOS et Linux (ou WSL) :bash
+```bash
 curl -LsSf https://astral.sh/uv/install.sh | sh
+```
+Ne pas oublier le proxy 
 Use code with caution.
 • Sur Windows (via PowerShell) : [1] (https://www.linoa.com/blog/posts/2025/python-uv-introduction/), [2] (https://www.docstring.fr/blog/quest-ce-que-uv-en-python/)
 powershell
